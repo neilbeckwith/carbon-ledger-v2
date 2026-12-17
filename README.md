@@ -1,10 +1,10 @@
-# Carbon Ledger (history)
+# Carbon Ledger v2
 
-> **Middle version with the full main history (November 2026), superseded.** The current Carbon Ledger is [neilbeckwith/carbon-ledger](https://github.com/neilbeckwith/carbon-ledger).
+> **Version 2, the middle version with the full main history (November 2026), superseded.** The current Carbon Ledger is [neilbeckwith/carbon-ledger-v3](https://github.com/neilbeckwith/carbon-ledger-v3).
 
-[![Deploy to GitHub Pages](https://github.com/neilbeckwith/carbon-ledger-history/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/neilbeckwith/carbon-ledger-history/actions/workflows/deploy-pages.yml)
+[![Deploy to GitHub Pages](https://github.com/neilbeckwith/carbon-ledger-v2/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/neilbeckwith/carbon-ledger-v2/actions/workflows/deploy-pages.yml)
 
-**Live site:** [neilbeckwith.github.io/carbon-ledger-history](https://neilbeckwith.github.io/carbon-ledger-history/) · **Live demo:** [Carbon Ledger](https://carbon-ledger-2026.grok.me/)
+**Live site:** [neilbeckwith.github.io/carbon-ledger-v2](https://neilbeckwith.github.io/carbon-ledger-v2/) · **Live demo:** [Carbon Ledger](https://carbon-ledger-2026.grok.me/)
 
 A single page that counts CO₂ in the air and the fluxes that move it between rock, vegetation, soils, cropland, the mixed layer, and the deep ocean. It runs entirely in the browser — open the live site and it starts counting, no sign-in or install needed. It integrates the 2026 annual rates into running tonne totals, and shows a reconstructed Mauna Loa concentration beside a global-mean concentration used for the atmospheric mass. The same page draws where this year’s emissions go, a compartment diagram (filterable, and clickable by box or arrow), source and sink rows, fast-cycle and slow-geology rows kept out of the books, and a chart of rounded Mauna Loa annual means from 1959 to 2025.
 
