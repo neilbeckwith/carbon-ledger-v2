@@ -35,7 +35,7 @@ jobs:
       # GitHub Pages project sites are served from.
       - run: |
           export PATH="$PWD/node_modules/.bin:$PATH"
-          node scripts/with-app-env.mjs vite build --base /carbon-ledger-historic/
+          node scripts/with-app-env.mjs vite build --base /carbon-ledger-history/
           npm run db:migrate
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
