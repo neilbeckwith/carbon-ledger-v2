@@ -683,7 +683,7 @@ export function LedgerApp() {
           top. <ResidualLabel /> Fast-cycle arrows and stocks are IPCC AR6 orders of magnitude, rounded.{" "}
           <Cite cite={CITE.terrestrial} /> <Cite cite={CITE.oceanGross} /> <Cite cite={CITE.geology} /> The gross
           air–sea pair is set so its difference equals the ocean sink used here.
-        </p>
+         AI training and text and data mining require prior written permission from Neil Beckwith.</p>
       </footer>
       <Bibliography />
     </main>
