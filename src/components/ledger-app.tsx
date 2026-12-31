@@ -209,6 +209,21 @@ export function LedgerApp() {
   const [rowId, setRowId] = useState<string | null>("row-ag-draw");
   const [tickerId, setTickerId] = useState<TickerId>("net");
 
+  const [night, setNight] = useState(false);
+  useEffect(() => {
+    setNight(document.documentElement.getAttribute("data-theme") === "dark");
+  }, []);
+  function toggleNight() {
+    const next = night ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try {
+      window.localStorage.setItem("nb-theme", next);
+    } catch {
+      /* storage unavailable; theme still applies for this visit */
+    }
+    setNight(!night);
+  }
+
   const ticker = TICKERS.find((item) => item.id === tickerId) ?? TICKERS[0];
   const ppm = maunaLoaPpm(now);
   const globalPpm = globalMeanPpm(now);
@@ -260,6 +275,15 @@ export function LedgerApp() {
           <span className="pip" aria-hidden="true" />
           Counting · {formatUtc(now)}
         </div>
+        <button
+          type="button"
+          className="nb-theme-toggle"
+          data-nb-theme-toggle
+          aria-pressed={night}
+          onClick={toggleNight}
+        >
+          Night mode
+        </button>
       </header>
 
       <p className="lede">
