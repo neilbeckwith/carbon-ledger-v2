@@ -16,7 +16,7 @@ export const Route = createRootRoute({
         content:
           "A live count of CO₂ in the atmosphere and the fluxes between air, land, ocean, and rock.",
       },
-      { name: "theme-color", content: "#101411" },
+      { name: "theme-color", content: "#ffffff" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
@@ -32,8 +32,9 @@ export const Route = createRootRoute({
     ],
   }),
   component: () => (
-    <html lang="en" className="antialiased" suppressHydrationWarning>
+    <html lang="en" data-theme="light" className="antialiased" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: "(function(){var t=\"light\";try{if(localStorage.getItem(\"nb-theme\")===\"dark\")t=\"dark\";}catch(e){}document.documentElement.setAttribute(\"data-theme\",t);})();" }} />
         <HeadContent />
       </head>
       <body>
